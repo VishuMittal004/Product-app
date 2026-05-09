@@ -1,38 +1,28 @@
-# 🛍️ Product Explorer
+# Product Explorer
 
 A React Native mobile application that allows users to browse products fetched from a public API, view detailed product information, and manage a persistent favorites list — built as part of an internship project.
 
-## 📲 Download APK
-
-> Try the app directly on your Android device — no build required!
+## Download APK
 
 [![Download APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android)](https://drive.google.com/file/d/1dmZ4akAe3FPh0cWI8aluoI7PYj2jv2N5/view?usp=sharing)
 
-**[⬇️ Click here to download the latest APK](https://drive.google.com/file/d/1dmZ4akAe3FPh0cWI8aluoI7PYj2jv2N5/view?usp=sharing)**
-
-> _Requires Android 7.0 (API 24) or higher. Enable "Install from unknown sources" in your device settings before installing._
+> Requires Android 7.0 (API 24) or higher. Enable "Install from unknown sources" in your device settings before installing.
 
 ---
 
-## 📱 Screenshots
+## Features
 
-> _Run the app to see it in action on your Android device or emulator._
-
----
-
-## ✨ Features
-
-- 📦 **Product Listing** — Browse a list of products fetched from a REST API
-- 🔍 **Product Detail** — View full product details including image, price, category, and description
-- ❤️ **Favorites** — Save and persist favorite products using AsyncStorage
-- 🔄 **Pull to Refresh** — Refresh the product list at any time
-- ⚠️ **Error Handling** — Graceful error states with retry capability
-- 🧠 **Redux State Management** — Centralized state with Redux Toolkit
-- 💾 **Offline Persistence** — Favorites persist across app restarts
+- **Product Listing** — Browse a list of products fetched from a REST API
+- **Product Detail** — View full product details including image, price, category, and description
+- **Favorites** — Save and persist favorite products using AsyncStorage
+- **Pull to Refresh** — Refresh the product list at any time
+- **Error Handling** — Graceful error states with retry capability
+- **Redux State Management** — Centralized state with Redux Toolkit
+- **Offline Persistence** — Favorites persist across app restarts
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
 | Technology | Version | Purpose |
 |---|---|---|
@@ -47,7 +37,7 @@ A React Native mobile application that allows users to browse products fetched f
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 ProductExplorer/
@@ -69,7 +59,7 @@ ProductExplorer/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -78,7 +68,7 @@ ProductExplorer/
 - **Android Studio** with:
   - Android SDK (API 35)
   - Android Emulator configured (or physical device)
-- **React Native CLI** environment set up → [Official Guide](https://reactnative.dev/docs/environment-setup)
+- React Native CLI environment set up — [Official Guide](https://reactnative.dev/docs/environment-setup)
 
 ### Installation
 
@@ -101,15 +91,15 @@ npm start
 npm run android
 ```
 
-> **Note:** Make sure your Android emulator is running or a physical device is connected before running `npm run android`.
+> Make sure your Android emulator is running or a physical device is connected before running `npm run android`.
 
 ---
 
-## 🏭 Building a Release APK
+## Building a Release APK
 
 ```bash
 # Step 1 — Bundle JavaScript
-mkdir android/app/src/main/assets -p
+mkdir android/app/src/main/assets
 npx react-native bundle \
   --platform android \
   --dev false \
@@ -129,7 +119,7 @@ android/app/build/outputs/apk/release/app-release.apk
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all unit tests
@@ -147,7 +137,7 @@ npm run lint
 
 ---
 
-## 🌐 API
+## API
 
 This app uses the [FakeStore API](https://fakestoreapi.com/) — a free public REST API for e-commerce data.
 
@@ -159,7 +149,7 @@ This app uses the [FakeStore API](https://fakestoreapi.com/) — a free public R
 
 ---
 
-## 📋 Scripts
+## Scripts
 
 | Script | Command | Description |
 |---|---|---|
@@ -171,7 +161,7 @@ This app uses the [FakeStore API](https://fakestoreapi.com/) — a free public R
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create your feature branch: `git checkout -b feature/my-feature`
@@ -181,13 +171,12 @@ This app uses the [FakeStore API](https://fakestoreapi.com/) — a free public R
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational/internship purposes.
 
 ---
 
-## 👤 Author
-
+## Author
 **Vishu Mittal**
 - GitHub: [@VishuMittal004](https://github.com/VishuMittal004)
