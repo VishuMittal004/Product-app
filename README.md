@@ -174,9 +174,3 @@ This app uses the [FakeStore API](https://fakestoreapi.com/) — a free public R
 ## License
 
 This project is for educational/internship purposes.
-
----
-
-## Author
-**Vishu Mittal**
-- GitHub: [@VishuMittal004](https://github.com/VishuMittal004)
